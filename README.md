@@ -88,11 +88,12 @@ Os veterinários são cadastrados com nome e CRMV. A clínica mantém um catálo
 
 Modelo Diagrama Entidade Relacionamento
 
-![Diagrama Entidade Relacionamento](diagramas/DER.png)
+![Diagrama Entidade Relacionamento]
+<img src="rint/TRABALHOFINALBANCO.drawio.png" alt="Texto">
 
 ## 3. Modelagem Lógica
 
-![Modelo Lógico](diagramas/modelo_logico.png)
+<img src="rint/DERFINAL.drawio.png" alt="Texto">
 
 ## 4. Modelagem Física
 
@@ -100,11 +101,15 @@ Para criar o banco de dados foi usado o Supabase. Abaixo o código SQL.
 
 Criando as tabelas (PRINT)
 
-![Criando as tabelas](prints/fisica/00_criando_tabelas.png)
+![Criando as tabelas]
 
-Tabelas Criadas (PRINT)
+<img src="rint/Criação.png" alt="Texto">
 
-![Tabelas criadas](prints/fisica/01_tabelas_criadas.png)
+Tabelas Criadas (PRINT) 
+
+![Tabelas criadas]
+
+<img src="rint/Tabelas.png" alt="Texto">
 
 Código SQL que foi usado para criar o Schema e as tabelas (arquivo `scripts/01_criacao.sql`)
 
